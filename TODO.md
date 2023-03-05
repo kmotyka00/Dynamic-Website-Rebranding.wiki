@@ -6,8 +6,8 @@ Write function which gets color name by requesting this API: https://www.thecolo
 - Think about architecture of app 
 
 # Together
-Think about:
-* changing order of key and value in self.colors_group dictionary and also about name change
+
+PATH problem when running app from main and tests
 
 Read about:
 * testing functionalities with mocking instead of creating objects and doing multiple irrelevant actions before actual testing
